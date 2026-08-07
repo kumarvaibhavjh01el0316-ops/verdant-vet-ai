@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Vet",
+  "description": "Your Plant's Personal Doctor - AI Plant Diagnosis, Care Reminders, Health Tracking, and Botanist Chat.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
